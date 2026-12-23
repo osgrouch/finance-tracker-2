@@ -1,0 +1,42 @@
+name: Task
+description: Technical work with no direct user-facing value
+title: "[Task] "
+labels: ["task"]
+projects: ["osgrouch/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What this enables or protects. Link the story or decision (D-NNN).
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: Checked off during Validating. Prefer checks that can be run.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: input
+    id: parent
+    attributes:
+      label: Parent story
+      placeholder: "#12"
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes

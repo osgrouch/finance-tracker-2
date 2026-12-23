@@ -1,0 +1,73 @@
+name: Bug
+description: Something isn't working as intended
+title: "[Bug] "
+labels: ["bug"]
+projects: ["osgrouch/1"]
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from a known state. One action per step, exact values.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened. Quote error messages exactly.
+    validations:
+      required: true
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often
+      options: [Every time, Sometimes, Happened once]
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Technical impact, not urgency (urgency is the board's Priority).
+      options:
+        - "Critical: data loss or wrong figures"
+        - "High: a feature is unusable"
+        - "Medium: works, but incorrectly or awkwardly"
+        - "Low: cosmetic"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Commit abc1234 · Firefox 146 · Windows 11"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / errors
+      render: shell
+  - type: input
+    id: related
+    attributes:
+      label: Related story
+      placeholder: "#12"
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] The steps above now produce the expected result
+        - [ ] A regression test covers this bug
+    validations:
+      required: true

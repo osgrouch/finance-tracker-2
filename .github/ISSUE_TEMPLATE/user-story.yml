@@ -1,0 +1,45 @@
+name: User story
+description: A feature described from the user's point of view
+title: "[Story] "
+labels: ["user-story"]
+projects: ["osgrouch/1"]
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: Story
+      value: "As a … I want … so that …"
+    validations:
+      required: true
+  - type: input
+    id: requirements
+    attributes:
+      label: Requirements
+      description: IDs from docs/requirements.md
+      placeholder: "FR-001, NFR-002"
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: >
+        Checked off during Validating. 3–7 criteria, including at least one
+        failure case. Each must be verifiable by using the app or running a test.
+      value: |
+        - [ ] **AC-1** Given … when … then …
+        - [ ] **AC-2** Given … when … then …
+    validations:
+      required: true
+  - type: textarea
+    id: legacy
+    attributes:
+      label: Legacy behaviour
+      description: How the old finance-tracker does this, and what we keep, change or drop.
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: Out of scope
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Context, open questions, links
