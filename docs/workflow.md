@@ -17,9 +17,12 @@ share an understanding of what we're building and why.
 
 ## 1. Define
 
-- Requirements go in [requirements.md](requirements.md), numbered FR-001
-  (functional), NFR-001 (non-functional) and ASR-001 (architecturally
-  significant).
+- Requirements go in [requirements.md](requirements.md), numbered CON-001
+  (constraint), FR-001 (functional), NFR-001 (non-functional) and ASR-001
+  (architecturally significant).
+- Goals with several steps or unclear error paths are worked through as
+  [use cases](use-cases/README.md), which help define its requirements and
+  user stories.
 - User stories that implement those requirements are opened as issues from
   the `User story` form. They reference the requirement IDs they cover.
 - Related tasks are opened from the `Task` form, and bugs from the `Bug` form.

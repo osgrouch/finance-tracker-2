@@ -69,12 +69,17 @@ Point to these documents rather than repeating their content here.
 
 - [docs/README.md](docs/README.md): index of the docs and where things go.
 - [docs/requirements.md](docs/requirements.md): numbered requirements
-  (FR-001 functional, NFR-001 non-functional, ASR-001 architecturally
-  significant).
+  (CON-001 constraint, FR-001 functional, NFR-001 non-functional, ASR-001
+  architecturally significant).
+- [docs/use-cases/](docs/use-cases/README.md): use cases (UC-001, ...), one
+  file each, written with the `use-case` skill.
 - [docs/decisions/](docs/decisions/README.md): the decision log, one file
   per decision, with the template and an index by scope.
 - [docs/workflow.md](docs/workflow.md): how work moves from idea to done.
 - [docs/architecture/](docs/architecture/): system design.
+- [.claude/skills/](.claude/skills/) and [.claude/agents/](.claude/agents/):
+  Claude's roles. The skill holds a role's instructions; the agent definition
+  only runs it as a subagent. Type `/pm` to work with the project manager.
 - [docs/diagrams/](docs/diagrams/): draw.io diagrams saved as `.drawio.svg`,
   which stay editable in draw.io and render on GitHub.
 

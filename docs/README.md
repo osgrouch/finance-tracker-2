@@ -12,7 +12,8 @@ system and the rationale behind it without reading all of the code.
 
 | Path | What it holds | What goes here |
 |---|---|---|
-| [requirements.md](requirements.md) | Numbered requirements: functional (FR), non-functional (NFR) and architecturally significant (ASR) | What the system must do |
+| [requirements.md](requirements.md) | Numbered requirements: constraints (CON), functional (FR), non-functional (NFR) and architecturally significant (ASR) | What the system must do, how well, and within what limits |
+| [use-cases/](use-cases/README.md) | Use cases: one file each (UC-001, UC-002, ...), with an index | How a user reaches a goal with the system, including what can go wrong |
 | [decisions/](decisions/README.md) | The decision log: one file per decision (D-001, D-002, ...), with the template and an index by scope | A decision made between multiple options, and why it was made |
 | [workflow.md](workflow.md) | How work moves from idea to done: board statuses, branches, pull requests and commit conventions | Oscar and Claude's process for building this webapp |
 | [architecture/](architecture/) | How the system is designed: its parts, data and how they fit together | How the system is built |
@@ -28,7 +29,7 @@ system and the rationale behind it without reading all of the code.
   the same commit.
 - **Linked, not repeated.** Each fact lives in one place. Other documents
   link to it instead of copying it.
-- **Stable IDs.** Requirement and decision IDs are never renumbered or
+- **Stable IDs.** Requirement, use case and decision IDs are never renumbered or
   reused, because issues, code comments and other docs refer to them.
 - **Diagrams stay editable.** A `.drawio.svg` file renders on GitHub and
   opens in draw.io for editing, so the image and its source can't drift
