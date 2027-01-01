@@ -13,6 +13,7 @@ system and the rationale behind it without reading all of the code.
 | Path | What it holds | What goes here |
 |---|---|---|
 | [requirements.md](requirements.md) | Numbered requirements: constraints (CON), functional (FR), non-functional (NFR) and architecturally significant (ASR) | What the system must do, how well, and within what limits |
+| [roadmap.md](roadmap.md) | Which features are planned for which version | Planned features and ideas for later versions |
 | [use-cases/](use-cases/README.md) | Use cases: one file each (UC-001, UC-002, ...), with an index | How a user reaches a goal with the system, including what can go wrong |
 | [decisions/](decisions/README.md) | The decision log: one file per decision (D-001, D-002, ...), with the template and an index by scope | A decision made between multiple options, and why it was made |
 | [workflow.md](workflow.md) | How work moves from idea to done: board statuses, branches, pull requests and commit conventions | Oscar and Claude's process for building this webapp |

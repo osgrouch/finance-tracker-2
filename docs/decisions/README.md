@@ -30,6 +30,7 @@ Decisions that affect the whole system or cut across areas.
 
 | ID | Title | Status | Issue |
 |---|---|---|---|
+| [D-001](D-001-versioning-scheme.md) | Version releases with Semantic Versioning, adapted to an app | Accepted | #2 |
 
 ## Entry template
 

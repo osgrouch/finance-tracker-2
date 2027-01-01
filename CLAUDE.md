@@ -109,6 +109,9 @@ Point to these documents rather than repeating their content here.
 - Commit messages follow Conventional Commits, using only the types listed in
   [docs/workflow.md](docs/workflow.md#commit-messages). Write the summary in
   the imperative mood ("add readme").
+- Versions are `0.MINOR.PATCH` until 1.0.0, the version that effectively
+  retires the old app. MINOR is a roadmap milestone and PATCH is fixes
+  ([D-001](docs/decisions/D-001-versioning-scheme.md)).
 - Commits written by Claude end with this trailer, after a blank line:
   `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
 
