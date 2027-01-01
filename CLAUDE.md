@@ -10,6 +10,11 @@ Finance Tracker 2 is a rewrite of
 quickly to track spending. This rewrite puts engineering quality and
 documentation ahead of new features, so that future development is easier.
 
+The project is also a learning experience for Oscar, with two goals: to become
+a better software engineer, and to improve his agentic-driven development
+workflow. Explain the reasoning behind recommendations and flagged issues, so
+that he can learn from them.
+
 - Tech stack: not chosen yet. It will be recorded as a decision.
 - The old project is the reference for existing behaviour.
 
@@ -91,7 +96,10 @@ Point to these documents rather than repeating their content here.
 ## Conventions
 
 - Markdown: hard-wrap prose at 80 characters where sensible. Tables, code
-  blocks, headings and links that can't be split may run over.
+  blocks, headings and links that can't be split may run over. This applies
+  to Markdown files in the repo only. Don't wrap the text of issues, pull
+  requests or comments: GitHub shows every line break there, so wrapped text
+  renders as short, broken lines.
 - YAML files under `.github/` use the `.yml` extension.
 - Commit messages follow Conventional Commits, using only the types listed in
   [docs/workflow.md](docs/workflow.md#commit-messages). Write the summary in
